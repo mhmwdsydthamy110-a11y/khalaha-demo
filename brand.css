@@ -1,0 +1,7 @@
+:root{
+  --ink:#170F0C; --ink2:#251512; --cream:#FFF3E4; --cream2:#F6E2CC; --line:rgba(26,18,13,.14);
+  --orange:#D63B25; --orange2:#F0603C; --deep:#9C2415; --amber:#E8A33A; --muted:#6B4F45;
+}
+::selection{background:#D63B25;color:#fff}
+.hero h1 span{color:#F0603C}
+.mcol h3{border-bottom-color:rgba(214,59,37,.32)}
